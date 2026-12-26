@@ -62,7 +62,7 @@ export default function Footer({ settings }) {
         </svg>
 
         <p style={{ color: 'rgba(245,240,232,0.25)', fontSize: '0.75rem', letterSpacing: '0.1em' }}>
-          2026 webforwedd .All rights reserved.
+          2026 weddrusi .All rights reserved.
         </p>
       </div>
     </footer>

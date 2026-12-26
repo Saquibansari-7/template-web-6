@@ -35,7 +35,8 @@ export default function App() {
   }
 
   const s = data.sections || {}
-  const visible = (key) => s[key] !== false
+  // const visible = (key) => s[key] !== false
+  const visible = (key) => key !== 'story' && key !== 'gallery' && s[key] !== false
 
   return (
     <>
